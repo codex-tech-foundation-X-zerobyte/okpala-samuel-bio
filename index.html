@@ -33,11 +33,26 @@
 <link rel="preload" as="image" href="photo.jpg" fetchpriority="high">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400&display=swap"></noscript>
+<!-- Icons: Font Awesome for contact/social icons, Devicon for tech logos -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+<script>
+/* Set the theme before first paint, from the device setting. The toggle in script.js changes it after that. No stored preference. */
+(function () {
+  try {
+    var dark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+  } catch (e) {
+    document.documentElement.setAttribute('data-theme', 'light');
+  }
+})();
+</script>
+<noscript><style>.reveal{opacity:1 !important;transform:none !important}</style></noscript>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"ProfilePage","@id":"https://okpala-samuel-profile.vercel.app/#page","url":"https://okpala-samuel-profile.vercel.app/","name":"Okpala Samuel (Kremz)","mainEntity":{"@id":"https://okpala-samuel-profile.vercel.app/#person"},"dateModified":"2026-11-20"},
+{"@type":"ProfilePage","@id":"https://okpala-samuel-profile.vercel.app/#page","url":"https://okpala-samuel-profile.vercel.app/","name":"Okpala Samuel (Kremz)","mainEntity":{"@id":"https://okpala-samuel-profile.vercel.app/#person"},"dateModified":"2026-12-04"},
 {"@type":"Person","@id":"https://okpala-samuel-profile.vercel.app/#person","name":"Okpala Chimaobi Samuel","alternateName":["Okpala Samuel","Kremz","Elon Kremz","ElonKremz"],"url":"https://okpala-samuel-profile.vercel.app/","image":"https://okpala-samuel-profile.vercel.app/photo.jpg","email":"mailto:okpalachimaobi55@gmail.com","sameAs":["https://github.com/elonkremz"],"jobTitle":"Co-founder","description":"Nigerian software developer and technology entrepreneur, co-founder of ADITH (Advancing Digital Innovation Through Human), co-founder and CEO of Sephry Tech (formerly Codex Tech Foundation) and creator of the Zerøbyte product ecosystem.","nationality":{"@type":"Country","name":"Nigeria"},"worksFor":[{"@id":"https://okpala-samuel-profile.vercel.app/#adith"},{"@type":"Organization","name":"Sephry Tech","alternateName":"Codex Tech Foundation","sameAs":["https://x.com/sephrytech","https://whatsapp.com/channel/0029Vb7uHKPLo4hdqdtZL72f","https://www.tiktok.com/@sephrytech"]}],"affiliation":{"@type":"CollegeOrUniversity","name":"Caritas University","address":{"@type":"PostalAddress","addressRegion":"Enugu State","addressCountry":"NG"}},"knowsAbout":["Software engineering","Artificial intelligence","Cybersecurity","Cloud infrastructure","React","TypeScript","Supabase"]},
-{"@type":"Organization","@id":"https://okpala-samuel-profile.vercel.app/#adith","name":"ADITH","alternateName":"Advancing Digital Innovation Through Human","description":"Parent company of the startups Sephry Tech, Sterling Technologies and Rizzbase.","founder":[{"@id":"https://okpala-samuel-profile.vercel.app/#person"},{"@type":"Person","name":"Samuel Amos Ekpo"},{"@type":"Person","name":"Paul Adamu"}],"subOrganization":[{"@type":"Organization","name":"Sephry Tech","alternateName":"Codex Tech Foundation","founder":[{"@id":"https://okpala-samuel-profile.vercel.app/#person"},{"@type":"Person","name":"Ochibe Favour"},{"@type":"Person","name":"Nzekwe Chinaza Mary Jane"}]},{"@type":"Organization","name":"Sterling Technologies"},{"@type":"Organization","name":"Rizzbase","founder":{"@type":"Person","name":"Paul Adamu"}}],"areaServed":"NG"}
+{"@type":"Organization","@id":"https://okpala-samuel-profile.vercel.app/#adith","name":"ADITH","alternateName":"Advancing Digital Innovation Through Human","description":"Parent company of the startups Sephry Tech, Sterling Technologies and Rizzbase.","founder":[{"@id":"https://okpala-samuel-profile.vercel.app/#person"},{"@type":"Person","name":"Samuel Amos Ekpo"},{"@type":"Person","name":"Paul Adamu"}],"subOrganization":[{"@type":"Organization","name":"Sephry Tech","alternateName":"Codex Tech Foundation","founder":[{"@id":"https://okpala-samuel-profile.vercel.app/#person"},{"@type":"Person","name":"Ochibe Favour"},{"@type":"Person","name":"Nzekwe Chinazaekpere Maryjane"}]},{"@type":"Organization","name":"Sterling Technologies"},{"@type":"Organization","name":"Rizzbase","founder":{"@type":"Person","name":"Paul Adamu"}}],"areaServed":"NG"}
 ]}
 </script>
 <link rel="stylesheet" href="styles.css">
@@ -47,7 +62,6 @@
 <div class="wrap">
 <header class="top">
 <a class="brand" href="#top">Okpala Samuel (Kremz)</a>
-<button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
 <nav id="nav" aria-label="Main">
 <ul>
 <li><a href="#adith">ADITH</a></li>
@@ -58,13 +72,17 @@
 <li><a href="#contact">Contact</a></li>
 </ul>
 </nav>
+<div class="top-actions">
+<button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch to dark mode" aria-pressed="false"><svg class="ico-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg><svg class="ico-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path></svg><span class="theme-label">Dark</span></button>
+<button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+</div>
 </header>
 <main id="main">
 <section class="hero" id="top">
 <div>
 <p class="role">Co-founder of ADITH · Co-founder and CEO of Sephry Tech</p>
-<h1>Okpala Samuel</h1>
-<p class="intro">Okpala Chimaobi Samuel, known as Kremz, is a Nigerian software developer and technology entrepreneur. He co-founded ADITH with Samuel Amos Ekpo and Paul Adamu, founded Sephry Tech, builds Zerøbyte, Gradeva, Oga Landlord and Campus, and studies Computer Science at Caritas University, Enugu.</p>
+<h1>Hi, I'm Samuel.</h1>
+<p class="intro">Most people call me Kremz. I'm a Nigerian software developer and technology entrepreneur. I co-founded ADITH with Samuel Amos Ekpo and Paul Adamu, I run Sephry Tech, and I'm building Zerøbyte, Gradeva, Oga Landlord and Campus while I study Computer Science at Caritas University, Enugu.</p>
 <div class="btns"><a class="btn main" href="#adith">Meet ADITH</a><a class="btn" href="#contact">Get in touch</a></div>
 </div>
 <figure class="photo">
@@ -73,19 +91,20 @@
 </figure>
 </section>
 
-<section class="adith" id="adith" aria-labelledby="adith-h">
+<section class="adith reveal" id="adith" aria-labelledby="adith-h">
 <p class="k">ADITH, the parent company</p>
 <h2 id="adith-h" class="acro disp"><b>A</b>dvancing <b>D</b>igital <b>I</b>nnovation <b>T</b>hrough <b>H</b>uman</h2>
 <p><strong>ADITH</strong> is the parent company of three startups: <strong>Sephry Tech</strong>, <strong>Sterling Technologies</strong> and <strong>Rizzbase</strong>. It was founded by three people: <strong>Okpala Samuel</strong>, <strong>Samuel Amos Ekpo</strong> and <strong>Paul Adamu</strong>.</p>
-<p>Sephry Tech was founded by Okpala Samuel, Ochibe Favour and Nzekwe Chinaza Mary Jane. Samuel Amos Ekpo is CEO of Sterling Technologies, and Paul Adamu is founder of Rizzbase.</p>
+<p>Sephry Tech was founded by Okpala Samuel, Ochibe Favour and Nzekwe Chinazaekpere Maryjane. Samuel Amos Ekpo is CEO of Sterling Technologies, and Paul Adamu is founder of Rizzbase.</p>
 </section>
 
-<section class="row" id="about">
+<section class="row reveal" id="about">
+<p class="num">01 · About</p>
 <h2>About</h2>
 <div class="about">
 <div>
-<p>Okpala Chimaobi Samuel, widely known as Kremz, is a Nigerian software developer studying Computer Science at Caritas University in Enugu State. He builds interconnected products rather than isolated apps, with a focus on software engineering, artificial intelligence, cybersecurity and cloud infrastructure.</p>
-<p>His ambition is to understand how technology works at a deeper level and to build the platforms other software depends on. He prefers clear technical plans, secure and maintainable systems, and products that can grow over time.</p>
+<p>I'm Okpala Chimaobi Samuel, widely known as Kremz, a Nigerian software developer studying Computer Science at Caritas University in Enugu State. I build interconnected products rather than isolated apps, with a focus on software engineering, artificial intelligence, cybersecurity and cloud infrastructure.</p>
+<p>What drives me is understanding how technology works at a deeper level, and building the platforms other software depends on. I prefer clear technical plans, secure and maintainable systems, and products that can grow over time.</p>
 </div>
 <dl class="facts">
 <div class="fact"><dt>Full name</dt><dd>Okpala Chimaobi Samuel</dd></div>
@@ -93,36 +112,39 @@
 <div class="fact"><dt>Origin</dt><dd>Anambra State, Nigeria</dd></div>
 <div class="fact"><dt>Studying</dt><dd>Computer Science, Caritas University</dd></div>
 <div class="fact"><dt>Co-founder of</dt><dd>ADITH (with Samuel Amos Ekpo and Paul Adamu)</dd></div>
-<div class="fact"><dt>Also leads</dt><dd>Sephry Tech (under ADITH), founded with Ochibe Favour and Nzekwe Chinaza Mary Jane</dd></div>
+<div class="fact"><dt>Also leads</dt><dd>Sephry Tech (under ADITH), founded with Ochibe Favour and Nzekwe Chinazaekpere Maryjane</dd></div>
 </dl>
 </div>
 </section>
 
-<section class="row" id="projects">
+<section class="row reveal" id="projects">
+<p class="num">02 · Projects</p>
 <h2>Projects</h2>
 <div class="list">
-<div><h3>Gradeva</h3><p>A school management system for small private schools in Nigeria. <span class="chip">In development</span></p></div>
-<div><h3>Oga Landlord</h3><p>A management system for landlords. <span class="chip">In development</span></p></div>
-<div><h3>Campus</h3><p>A social networking app where campus students meet and communicate with each other. <span class="chip">In development</span></p></div>
-<div><h3>Zerøbyte Business</h3><p>Business management SaaS for Nigerian SMEs: inventory, sales, purchasing, finance, staff and branches. <span class="chip">Launching late Nov or early Dec 2026</span></p></div>
+<div><h3>Gradeva</h3><p>I started Gradeva because small private schools in Nigeria still run on paper registers and scattered WhatsApp messages. It is a school management system built for them. <span class="chip">In development</span></p></div>
+<div><h3>Oga Landlord</h3><p>Landlords I know track rent in notebooks and memory. Oga Landlord is the management system I am building so they don't have to. <span class="chip">In development</span></p></div>
+<div><h3>Campus</h3><p>A social networking app where campus students meet and communicate with each other. I wanted students on my own campus to have one place for that. <span class="chip">In development</span></p></div>
+<div><h3>Zerøbyte Business</h3><p>Nigerian SMEs lose money they can't see. Zerøbyte Business is the tracker I wanted those businesses to have: inventory, sales, purchasing, finance, staff and branches in one place. <span class="chip">Launching December 2026</span></p></div>
 <div><h3>The Zerøbyte ecosystem</h3><p>An independent product family built to share identity, APIs and security: Zerøbyte ID, Cloud, Social, Copilot and Vault (built on the .zbb Zerøbyte Backup Bundle format).</p></div>
 </div>
 </section>
 
-<section class="row" id="skills">
+<section class="row reveal" id="skills">
+<p class="num">03 · Skills</p>
 <h2>Skills and interests</h2>
 <div>
 <div class="skills">
-<div><h3>Software</h3><p>React and TypeScript<br>Node.js<br>Supabase and PostgreSQL<br>REST APIs<br>Progressive web apps</p></div>
-<div><h3>Security</h3><p>Authentication<br>Access control<br>Secure API design<br>Database security<br>Data protection</p></div>
-<div><h3>AI</h3><p>AI agents<br>LLM integration<br>Business automation<br>Usage and billing systems</p></div>
-<div><h3>Cloud</h3><p>Cloudflare Workers<br>Vercel<br>Serverless<br>Monitoring</p></div>
+<div><h3>Software</h3><p><i class="devicon-react-original skill-ico" aria-hidden="true"></i>React and TypeScript<br><i class="devicon-typescript-plain skill-ico" aria-hidden="true"></i>TypeScript<br><i class="devicon-nodejs-plain skill-ico" aria-hidden="true"></i>Node.js<br><i class="devicon-supabase-plain skill-ico" aria-hidden="true"></i>Supabase and PostgreSQL<br><i class="fa-solid fa-plug skill-ico" aria-hidden="true"></i>REST APIs<br><i class="fa-solid fa-mobile-screen skill-ico" aria-hidden="true"></i>Progressive web apps</p></div>
+<div><h3>Security</h3><p><i class="fa-solid fa-shield-halved skill-ico" aria-hidden="true"></i>Authentication<br><i class="fa-solid fa-key skill-ico" aria-hidden="true"></i>Access control<br><i class="fa-solid fa-lock skill-ico" aria-hidden="true"></i>Secure API design<br><i class="fa-solid fa-database skill-ico" aria-hidden="true"></i>Database security<br><i class="fa-solid fa-user-shield skill-ico" aria-hidden="true"></i>Data protection</p></div>
+<div><h3>AI</h3><p><i class="fa-solid fa-robot skill-ico" aria-hidden="true"></i>AI agents<br><i class="fa-solid fa-brain skill-ico" aria-hidden="true"></i>LLM integration<br><i class="fa-solid fa-gears skill-ico" aria-hidden="true"></i>Business automation<br><i class="fa-solid fa-chart-line skill-ico" aria-hidden="true"></i>Usage and billing systems</p></div>
+<div><h3>Cloud</h3><p><i class="devicon-cloudflare-plain skill-ico" aria-hidden="true"></i>Cloudflare Workers<br><i class="devicon-vercel-original skill-ico" aria-hidden="true"></i>Vercel<br><i class="fa-solid fa-server skill-ico" aria-hidden="true"></i>Serverless<br><i class="fa-solid fa-gauge-high skill-ico" aria-hidden="true"></i>Monitoring</p></div>
 </div>
 <p class="note">These are working interests and tools, not a claim of mastery of every technology listed.</p>
 </div>
 </section>
 
-<section class="row" id="vision">
+<section class="row reveal" id="vision">
+<p class="num">04 · Mission</p>
 <h2>Mission</h2>
 <div>
 <p class="lede">To use software engineering and AI to build practical technology that empowers individuals, businesses and developers.</p>
@@ -135,33 +157,39 @@
 </div>
 </section>
 
-<section class="row" id="faq">
+<section class="row reveal" id="faq">
+<p class="num">05 · Questions</p>
 <h2>Questions people ask</h2>
 <div class="faqs">
-<div class="faq"><h3>Who is Okpala Samuel?</h3><p>Okpala Chimaobi Samuel, known as Kremz, is a Nigerian software developer and technology entrepreneur, co-founder of ADITH and co-founder and CEO of Sephry Tech.</p></div>
+<div class="faq"><h3>Who is Okpala Samuel?</h3><p>I'm Okpala Chimaobi Samuel, known as Kremz, a Nigerian software developer and technology entrepreneur, co-founder of ADITH and co-founder and CEO of Sephry Tech.</p></div>
 <div class="faq"><h3>What is ADITH?</h3><p>ADITH stands for Advancing Digital Innovation Through Human. It is the parent company of Sephry Tech, Sterling Technologies and Rizzbase, founded by Okpala Samuel, Samuel Amos Ekpo and Paul Adamu.</p></div>
-<div class="faq"><h3>Who is Kremz?</h3><p>Kremz, also written Elon Kremz or ElonKremz, is the personal brand name of Okpala Chimaobi Samuel.</p></div>
-<div class="faq"><h3>What is he building?</h3><p>Gradeva (school management), Oga Landlord (landlord management), Campus (student social network) and the Zerøbyte product ecosystem.</p></div>
-<div class="faq"><h3>What does he study?</h3><p>Computer Science at Caritas University, Enugu State.</p></div>
-<div class="faq"><h3>Where is he from?</h3><p>He is from Anambra State and is based in Nigeria.</p></div>
+<div class="faq"><h3>Who is Kremz?</h3><p>Kremz, also written Elon Kremz or ElonKremz, is my personal brand name.</p></div>
+<div class="faq"><h3>What is he building?</h3><p>I'm building Gradeva (school management), Oga Landlord (landlord management), Campus (student social network) and the Zerøbyte product ecosystem.</p></div>
+<div class="faq"><h3>What does he study?</h3><p>I study Computer Science at Caritas University, Enugu State.</p></div>
+<div class="faq"><h3>Where is he from?</h3><p>I'm from Anambra State and based in Nigeria.</p></div>
 </div>
 </section>
 </main>
 
-<section class="contact" id="contact">
+<section class="contact reveal" id="contact">
+<p class="num">06 · Contact</p>
 <h2>Contact</h2>
 <a class="hello" href="mailto:okpalachimaobi55@gmail.com">Say hello</a>
-<a href="mailto:okpalachimaobi55@gmail.com">okpalachimaobi55@gmail.com</a>
-<p class="links"><a href="https://github.com/elonkremz" rel="me noopener">GitHub</a><a href="https://x.com/sephrytech" rel="me noopener">X (Sephry Tech)</a><a href="https://whatsapp.com/channel/0029Vb7uHKPLo4hdqdtZL72f" rel="me noopener">WhatsApp Channel (Sephry Tech)</a><a href="https://www.tiktok.com/@sephrytech" rel="me noopener">TikTok (Sephry Tech)</a></p>
+<a href="mailto:okpalachimaobi55@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> okpalachimaobi55@gmail.com</a>
+<p class="links"><a href="https://github.com/elonkremz" rel="me noopener"><i class="fa-brands fa-github" aria-hidden="true"></i> GitHub</a><a href="https://x.com/sephrytech" rel="me noopener"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i> X (Sephry Tech)</a><a href="https://whatsapp.com/channel/0029Vb7uHKPLo4hdqdtZL72f" rel="me noopener"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Channel (Sephry Tech)</a><a href="https://www.tiktok.com/@sephrytech" rel="me noopener"><i class="fa-brands fa-tiktok" aria-hidden="true"></i> TikTok (Sephry Tech)</a></p>
+<p class="note">A quick note while I tidy this page up: I'm still confirming whether my GitHub link should point to codextech-lab instead of elonkremz, and the exact Zerøbyte launch date.</p>
 </section>
-<footer>
+</div>
+<footer class="site-footer">
+<div class="wrap">
 <div class="foot-in">
-<div><p class="foot-name">Okpala Samuel (Kremz)</p><p class="foot-sub">Co-founder of ADITH. Building software in Nigeria.</p></div>
-<nav aria-label="Footer"><a href="#adith">ADITH</a><a href="#projects">Projects</a><a href="#faq">Questions</a><a href="#contact">Contact</a><a href="#top">Back to top</a></nav>
+<div><p class="foot-name">Okpala Samuel (Kremz)</p><p class="foot-sub">Co-founder of ADITH. Building software in Nigeria.</p><p class="foot-mail"><a href="mailto:okpalachimaobi55@gmail.com">okpalachimaobi55@gmail.com</a></p></div>
+<nav aria-label="Footer"><a href="#adith">ADITH</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#faq">Questions</a><a href="#contact">Contact</a></nav>
 </div>
-<p class="copy">© 2026 Okpala Chimaobi Samuel. All rights reserved.</p>
+<div class="foot-bottom"><p class="copy">© 2026 Okpala Chimaobi Samuel. All rights reserved.</p><a href="#top">Back to top</a></div>
+</div>
 </footer>
-</div>
+<button class="to-top" id="toTop" type="button" aria-label="Back to top"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"></path></svg></button>
 <script src="script.js" defer></script>
 </body>
 </html>
