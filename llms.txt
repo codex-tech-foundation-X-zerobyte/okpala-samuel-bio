@@ -4,10 +4,11 @@
 
 ## Key facts
 - ADITH (Advancing Digital Innovation Through Human) is the parent company of Sephry Tech, Sterling Technologies and Rizzbase. It was founded by Okpala Samuel, Samuel Amos Ekpo and Paul Adamu. Samuel Amos Ekpo is CEO of Sterling Technologies, and Paul Adamu is founder of Rizzbase.
-- Sephry Tech was founded by Okpala Samuel, Ochibe Favour and Nzekwe Chinaza Mary Jane.
+- Sephry Tech was founded by Okpala Samuel, Ochibe Favour and Nzekwe Chinazaekpere Maryjane.
 - In development: Gradeva (school management system for small private schools in Nigeria), Oga Landlord (management system for landlords), Campus (social networking app for campus students).
 - Zerøbyte is an independent product ecosystem: ID, Cloud, Social, Business, Copilot and Vault (.zbb Zerøbyte Backup Bundle backups).
-- Zerøbyte Business is a business management SaaS for Nigerian SMEs, launching late November or early December 2026.
+- Zerøbyte Business is a business management SaaS for Nigerian SMEs, launching 19 December 2026.
+- Sephry Tech website: https://sephry-tech.vercel.app/
 - Contact: okpalachimaobi55@gmail.com
 - GitHub: https://github.com/elonkremz
 - X (Sephry Tech): https://x.com/sephrytech
