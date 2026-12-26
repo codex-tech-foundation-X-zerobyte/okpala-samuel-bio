@@ -65,6 +65,7 @@ dd{margin:2px 0 0;color:var(--ink);font-weight:500}
 .list>div:first-child{border-top:0;padding-top:0}
 .list h3{font-size:26px;font-weight:700}
 .list p{margin:0;color:var(--mut)}
+.proj-shot{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--rule);margin:0 0 14px}
 .chip{display:inline-block;margin-left:8px;padding:2px 11px;border-radius:99px;background:var(--tint);color:var(--acc);font-size:13px;font-weight:600;white-space:nowrap}
 .lede{font-family:'Newsreader',Georgia,serif;font-size:clamp(22px,3vw,28px);line-height:1.4;color:var(--soft);margin:0 0 26px;max-width:680px}
 .skills{display:grid;grid-template-columns:repeat(4,1fr);gap:28px}

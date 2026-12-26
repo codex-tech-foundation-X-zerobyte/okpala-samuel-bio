@@ -1,13 +1,12 @@
 # Okpala Chimaobi Samuel (Kremz)
 
-> Okpala Chimaobi Samuel, known as Kremz, Elon Kremz or ElonKremz, is a Nigerian software developer and technology entrepreneur. He is a co-founder of ADITH (Advancing Digital Innovation Through Human), co-founder and CEO of Sephry Tech (formerly Codex Tech Foundation) and creator of the Zerøbyte product ecosystem. He is from Anambra State, based in Nigeria, and studies Computer Science at Caritas University, Enugu State.
+> Okpala Chimaobi Samuel, known as Kremz, Elon Kremz or ElonKremz, is a Nigerian software developer and technology entrepreneur. He is President and Head of ADITH (Advancing Digital Innovation Through Human) and co-founder and CEO of Sephry Tech Corp (formerly Codex Tech). He is from Anambra State, based in Nigeria, and studies Computer Science at Caritas University, Enugu State.
 
 ## Key facts
 - ADITH (Advancing Digital Innovation Through Human) is the parent company of Sephry Tech, Sterling Technologies and Rizzbase. It was founded by Okpala Samuel, Samuel Amos Ekpo and Paul Adamu. Samuel Amos Ekpo is CEO of Sterling Technologies, and Paul Adamu is founder of Rizzbase.
 - Sephry Tech was founded by Okpala Samuel, Ochibe Favour and Nzekwe Chinazaekpere Maryjane.
-- In development: Gradeva (school management system for small private schools in Nigeria), Oga Landlord (management system for landlords), Campus (social networking app for campus students).
-- Zerøbyte is an independent product ecosystem: ID, Cloud, Social, Business, Copilot and Vault (.zbb Zerøbyte Backup Bundle backups).
-- Zerøbyte Business is a business management SaaS for Nigerian SMEs, launching 19 December 2026.
+- Zerøbyte Business, a sales, stock, customers and expenses tracker in naira for Nigerian makers and sellers, launched 19 December 2026 with a free 14-day trial.
+- Official 2027 product plan (15 serious products): Gradeva (launching 7 January 2027, preview available now), Oga Landlord (beta preview), Dex (live beta), ADITH Developer Platform (in development), Zerøbyte Shield (live beta), AgentGuard (in development), Campus Hub (in development), Sephry OS (planned 2027), Sephry AI Dashboard (planned 2027), AI Tutors (planned 2027), human verification/deepfake detection (planned 2027), pharmacy/clinic stock software (planned 2027), agentic commerce (planned 2027), enterprise AI automation for SMEs (planned 2027), identity/trust layer for Nigerian online sellers (planned 2027).
 - Sephry Tech website: https://sephry-tech.vercel.app/
 - Contact: okpalachimaobi55@gmail.com
 - GitHub: https://github.com/elonkremz
